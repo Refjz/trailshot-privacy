@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TrailShot Privacy Policy</title>
+<meta name="description" content="Privacy Policy for the TrailShot app (com.refjz.trailshot)">
+<link rel="alternate" hreflang="id" href="../id/">
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--fg:#0f172a;--muted:#475569;--line:#e2e8f0;--acc:#d9600a}
+@media (prefers-color-scheme:dark){:root{--bg:#07090F;--card:#111521;--fg:#e5e7eb;--muted:#9ca3af;--line:#1f2533;--acc:#FF9A4D}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:linear-gradient(135deg,#FF7A1A,#7a2e05);color:#fff;padding:28px 16px}
+.wrap{max-width:780px;margin:0 auto}
+header .wrap{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px}
+.brand svg{width:44px;height:44px;border-radius:11px;flex:none}
+header a{color:#fff;opacity:.9;font-size:14px;border:1px solid rgba(255,255,255,.55);padding:6px 12px;border-radius:999px;text-decoration:none}
+main{padding:24px 16px 48px}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 24px 24px}
+h1{font-size:28px;line-height:1.25;margin:20px 0 12px}h2{font-size:20px;margin:32px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+a{color:var(--acc);word-break:break-word}code{background:var(--bg);padding:1px 6px;border-radius:6px;font-size:.9em}
+table{width:100%;border-collapse:collapse;font-size:15px;display:block;overflow-x:auto}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600}
+footer{color:var(--muted);font-size:13px;text-align:center;margin-top:24px}
+@media (max-width:520px){article{padding:4px 16px 16px}h1{font-size:24px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><svg viewBox="0 0 108 108" aria-hidden="true"><rect width="108" height="108" fill="#FF7A1A"/><path d="M18 80 L44 42 L58 60 L68 48 L90 80 Z" fill="#fff"/><circle cx="76" cy="30" r="8" fill="#fff" fill-opacity=".9"/></svg>TrailShot</div><a href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a></div></header>
+<main><div class="wrap"><article>
+<h1>TrailShot Privacy Policy</h1>
+<p><strong>Effective date:</strong> 9 December 2026<br><strong>App:</strong> TrailShot (<code>com.refjz.trailshot</code>)<br><strong>Developer:</strong> Refjz<br><strong>Contact:</strong> <a href="mailto:support@zidnysoft.com">support@zidnysoft.com</a></p>
+<p>This policy explains what data the TrailShot app (the &quot;App&quot;), a geotag camera that stamps the place, a mini map, weather, altitude and your @handle on your photos and videos, processes, what it is used for, and how you control it.</p>
+
+<h2>Summary</h2>
+<ul>
+<li>The App has <strong>no sign-in</strong> and <strong>no developer server</strong>. The developer does not collect, receive or store your personal data.</li>
+<li>Your photos, videos, stamp data and settings are <strong>stored only on your phone</strong>.</li>
+<li>Location is used <strong>only while the camera is open</strong> (never in the background) to fill in the stamp. To do so the App requests the place name, weather and map tiles from third-party services (section 2).</li>
+<li>The App shows <strong>Google AdMob ads</strong> (never on the camera screen), which may use the device advertising ID (section 3). Ads can be removed with a one-time Google Play purchase (section 4).</li>
+<li>There is no analytics, tracking or crash-reporting SDK from the developer.</li>
+</ul>
+
+<h2>1. Data stored on your device</h2>
+<p>The following data is created when you use the App and is kept in the App's internal storage on your phone:</p>
+<ul>
+<li><strong>Photos and videos</strong> you take: the stamped version and, for photos, also the unstamped original (so you can change the stamp later).</li>
+<li><strong>Stamp data for each shot</strong>: time taken, GPS coordinates, accuracy, altitude, compass heading, place name and address, country, the weather at the time, caption/hashtags and your social @handle.</li>
+<li><strong>Settings</strong>: the social @handle you enter, stamp style, aspect ratio, language and camera options.</li>
+<li>Your &quot;Remove ads&quot; purchase status (section 4).</li>
+</ul>
+<p>If &quot;Save to phone gallery&quot; is on (default: on), stamped photos/videos are also saved to the device gallery. Files in the gallery are managed by Android and remain there even if you delete the shot in the App or uninstall the App.</p>
+<p>This data is not sent to the developer. Android may include App data in your <strong>device backup to your Google account</strong> if backup is turned on on your phone; that is governed by your Android backup settings and Google's Privacy Policy.</p>
+
+<h2>2. Location and third-party services for the stamp</h2>
+<p>While the camera is open and location permission is granted, the App reads your device's GPS location, altitude and compass to show and print them on the stamp. Location is <strong>not</strong> used in the background and is not sent to the developer. To complete the stamp, the App contacts these services directly from your phone:</p>
+<table>
+<thead><tr><th>Service</th><th>Data sent</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td>Android's built-in geocoder (usually provided by Google)</td><td>Coordinates</td><td>Turn coordinates into a place name and address</td></tr>
+<tr><td>Open-Meteo (<code>api.open-meteo.com</code>)</td><td>Rounded coordinates (3 decimals, about 100 m)</td><td>Current weather (temperature, humidity, wind, conditions)</td></tr>
+<tr><td>Map tile servers: OpenStreetMap (<code>tile.openstreetmap.org</code>), OpenTopoMap (<code>tile.opentopomap.org</code>) or Esri World Imagery (<code>server.arcgisonline.com</code>), depending on the map type you choose</td><td>Map tile numbers around your location (which reveal your approximate area)</td><td>The mini map on the stamp, only when the mini map is on</td></tr>
+</tbody></table>
+<p>As with any internet connection, these services also receive your IP address and basic technical information (such as app/device type). Their processing is governed by their own policies: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://open-meteo.com/en/terms">Open-Meteo</a>, <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation</a>, <a href="https://opentopomap.org/about">OpenTopoMap</a> and <a href="https://www.esri.com/en-us/privacy/overview">Esri</a>.</p>
+<p>If you tap &quot;Map&quot; on a shot in the Gallery, that shot's coordinates are opened in Google Maps (app or browser) at your request.</p>
+<p><strong>Important:</strong> the location, address, coordinates and @handle printed on the stamp are <strong>visible to anyone</strong> who sees the photo/video. Check the stamp before sharing, and turn off coordinates, the mini map or altitude in Settings if you don't want to show them.</p>
+
+<h2>3. Advertising (Google AdMob)</h2>
+<p>The App uses Google's Mobile Ads SDK (AdMob) to show banner ads on the Gallery and Settings screens and an occasional full-screen ad when switching tabs. The camera screen is always ad-free. No ads are loaded at all after you buy &quot;Remove ads&quot;.</p>
+<p>To show and measure ads and to prevent fraud, the AdMob SDK may collect and send to Google:</p>
+<ul>
+<li>the <strong>Android advertising ID</strong> and other device identifiers,</li>
+<li>IP address and approximate location derived from it,</li>
+<li>device and app information (model, Android version, language, App version),</li>
+<li>ad interactions (impressions and clicks) and ad SDK diagnostics/crash data.</li>
+</ul>
+<p>Your GPS location, photos and videos are <strong>not</strong> shared with AdMob or advertisers. Ad data is collected and processed directly by Google, not by the developer. How Google uses data from partner apps: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+<p><strong>Your consent and choices:</strong></p>
+<ul>
+<li>Where required (for example the EU/EEA, the UK and some US states), the App shows Google's consent form (User Messaging Platform) before any ads are loaded. You can change your choice at any time in Settings → <em>Ad privacy options</em>.</li>
+<li>You can reset or delete your advertising ID, or opt out of personalized ads, in Android Settings → Google → Ads (or Privacy → Ads).</li>
+</ul>
+
+<h2>4. &quot;Remove ads&quot; purchase (Google Play Billing)</h2>
+<p>The one-time &quot;Remove ads&quot; purchase is processed entirely by <strong>Google Play</strong>. The developer does not receive your payment details. The App only asks Google Play on your phone whether your Google Play account owns the product, then stores an &quot;ad-free&quot; flag on the device. Payments are governed by the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">Google Payments Privacy Notice</a>.</p>
+
+<h2>5. App permissions</h2>
+<table>
+<thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td>Camera</td><td>Take photos and videos</td></tr>
+<tr><td>Microphone (record audio)</td><td>Record sound with videos. Not used for photos</td></tr>
+<tr><td>Precise and approximate location (only while the App is in use)</td><td>Coordinates, altitude, place name, weather and mini map on the stamp (section 2). No background location access</td></tr>
+<tr><td>Storage (Android 12 and below only)</td><td>Save photos/videos to the phone gallery. The App does not read other photos or videos in your gallery</td></tr>
+<tr><td>Internet</td><td>Place names, weather, map tiles, ads and Google Play Billing</td></tr>
+<tr><td>Vibrate</td><td>Haptic feedback on buttons</td></tr>
+<tr><td>Advertising ID (<code>AD_ID</code>)</td><td>Used by the AdMob SDK for ads (section 3)</td></tr>
+</tbody></table>
+<p>The App still works without location permission; the stamp then has no location. The App does not request access to your contacts, SMS or accounts.</p>
+
+<h2>6. Data sharing</h2>
+<p>The developer does not sell, rent or share your data with anyone. The only third parties that receive data directly from your phone are the services in section 2, Google AdMob (section 3) and Google Play (section 4). Photos/videos you share with the Share button are sent to the app you choose, at your request.</p>
+
+<h2>7. Your control and data deletion</h2>
+<ul>
+<li><strong>Delete a shot:</strong> open Gallery → select the shot → <em>Delete</em>. The photo/video in the App and its stamp data are removed. The copy in your phone gallery is not deleted; remove it in your Gallery/Photos app.</li>
+<li><strong>Delete all data:</strong> Android Settings → Apps → TrailShot → Storage → <em>Clear data</em>, or uninstall the App.</li>
+<li>Turn off location, weather, coordinates, altitude or the mini map at any time in Settings, or revoke location/camera/microphone permission in Android settings.</li>
+<li>Change your ad consent in Settings → <em>Ad privacy options</em> (where available in your region), and reset or delete your advertising ID in Android settings.</li>
+</ul>
+<p>Because the developer does not store your data on any server, there is no data held by the developer to delete.</p>
+
+<h2>8. Security</h2>
+<p>Connections to third-party services use HTTPS. App data is kept in the App's internal storage, which other apps cannot read.</p>
+
+<h2>9. Children</h2>
+<p>The App is not directed at children under 13 and does not knowingly collect data from children. Ads in the App are not directed at children.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If this policy changes, the latest version will be posted on this page with a new effective date.</p>
+
+<h2>11. Contact</h2>
+<p>Privacy questions can be sent to <a href="mailto:support@zidnysoft.com">support@zidnysoft.com</a>.</p>
+</article><footer>© 2026 Refjz · TrailShot · <a href="../id/" hreflang="id">Bahasa Indonesia</a></footer></div></main>
+</body>
+</html>
